@@ -3,6 +3,8 @@ from fastapi.middleware.cors import CORSMiddleware
 from app.routes import soil
 from app.routes.auth import router as auth_router
 
+import utils.transport
+import utils.session
 app = FastAPI(title="Soil Digital Twin API", version="1.0.0")
 
 app.add_middleware(
